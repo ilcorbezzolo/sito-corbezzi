@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Vacanze Il Corbezzolo - Pistoia, Toscana</title>
+    <meta name="description" content="Il Corbezzolo - Casa vacanze in collina vicino Pistoia, Toscana. Vista panoramica, piscina idromassaggio, giardino, vicino alla stazione di Corbezzi.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="logo">
+            <a href="index.html">🌿 Casa Vacanze<br><span class="logo-sub">Il Corbezzolo</span></a>
+        </div>
+        <nav class="main-nav">
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+            <ul id="navMenu">
+                <li><a href="#descrizione" data-i18n="nav_casa">La Casa</a></li>
+                <li><a href="#servizi" data-i18n="nav_servizi">Servizi</a></li>
+                <li><a href="#galleria" data-i18n="nav_galleria">Galleria</a></li>
+                <li><a href="#territorio" data-i18n="nav_territorio">Territorio</a></li>
+                <li><a href="#contatti" data-i18n="nav_contatti">Contatti</a></li>
+            </ul>
+        </nav>
+        <div class="lang-selector" id="langSelector">
+            <button class="lang-btn" id="langBtn" aria-label="Seleziona lingua">
+                <span class="lang-flag" id="currentFlag">🇮🇹</span>
+                <span class="lang-name" id="currentLang">IT</span>
+                <span class="lang-arrow">▾</span>
+            </button>
+            <ul class="lang-dropdown" id="langDropdown">
+                <li data-lang="it"><span class="flag">🇮🇹</span> Italiano</li>
+                <li data-lang="en"><span class="flag">🇬🇧</span> English</li>
+                <li data-lang="de"><span class="flag">🇩🇪</span> Deutsch</li>
+                <li data-lang="fr"><span class="flag">🇫🇷</span> Français</li>
+                <li data-lang="es"><span class="flag">🇪🇸</span> Español</li>
+                <li data-lang="pt"><span class="flag">🇵🇹</span> Português</li>
+                <li data-lang="uk"><span class="flag">🇺🇦</span> Українська</li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1 data-i18n="hero_title">Il Corbezzolo</h1>
+        <p data-i18n="hero_desc">Una casetta in collina tra le verdi colline di Pistoia, con vista panoramica, piscina idromassaggio, tanta natura e vicina alle città d'arte della Toscana.</p>
+        <div class="hero-buttons">
+            <a href="#contatti" class="btn btn-primary" data-i18n="hero_prenota">Prenota ora</a>
+            <a href="#descrizione" class="btn btn-outline" data-i18n="hero_scopri">Scopri la casa</a>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <div class="contatti-rapidi">
+        <div class="contatto-item"><span class="icon">🧑</span><h4 data-i18n="cr_host">Host</h4><p>Ilaria e Massimo</p></div>
+        <div class="contatto-item"><span class="icon">📞</span><h4 data-i18n="cr_telefono">Telefono</h4><p><a href="tel:+393297973369">329 797 3369</a></p></div>
+        <div class="contatto-item"><span class="icon">✉️</span><h4 data-i18n="cr_email">Email</h4><p><a href="mailto:ilcorbezzolo7@gmail.com">ilcorbezzolo7@gmail.com</a></p></div>
+        <div class="contatto-item"><span class="icon">📍</span><h4 data-i18n="cr_indirizzo">Indirizzo</h4><p>Via Stazione di Corbezzi 7A, Pistoia</p></div>
+    </div>
+</div>
+
+<section id="descrizione">
+    <div class="container">
+        <h2 data-i18n="desc_title">Il Corbezzolo</h2>
+        <p class="section-subtitle" data-i18n="desc_sub">Casetta in collina, immersa nel verde e nella tranquillità toscana</p>
+        <div class="descrizione-grid">
+            <div><img src="images/casa2.jpg" alt="Vista esterna della casa Il Corbezzolo"></div>
+            <div>
+                <p data-i18n="desc_p1">Il Corbezzolo è una casetta in collina composta da cucina e due camere da letto, perfetta per famiglie o piccoli gruppi in cerca di relax e che amano visitare le bellissime città d'arte della Toscana, da qui raggiungibili comodamente seduti sul treno che ferma vicino a casa.</p>
+                <ul class="feature-list">
+                    <li data-i18n="feat1">1 camera con letto matrimoniale</li>
+                    <li data-i18n="feat2">1 camera con due letti singoli</li>
+                    <li data-i18n="feat3">Cucina completamente equipaggiata</li>
+                    <li data-i18n="feat4">Vista panoramica sulle colline</li>
+                    <li data-i18n="feat5">Giardino soleggiato</li>
+                    <li data-i18n="feat6">Resede ombreggiato</li>
+                    <li data-i18n="feat7">Piccola piscina idromassaggio esterna</li>
+                    <li data-i18n="feat8">Barbecue</li>
+                    <li data-i18n="feat9">Orto con verdure fresche di stagione</li>
+                    <li data-i18n="feat10">Biblioteca degli ospiti</li>
+                </ul>
+                <div class="info-box">
+                    <p data-i18n="info_treno">Per gli spostamenti è possibile utilizzare il treno dalla vicina <a href="stazione/stazione-corbezzi.html"><strong>Stazione di Corbezzi</strong></a> (circa 200 metri), sulla linea Pistoia – Porretta Terme.</p>
+                    <p style="margin-top:10px;" data-i18n="info_citta">Da qui è possibile raggiungere comodamente: <strong>Firenze</strong>, <strong>Lucca</strong>, <strong>Castagno</strong> e <strong>Porretta Terme</strong>.</p>
+                    <p style="margin-top:10px;" data-i18n="info_trek">🥾 Per gli amanti del trekking, è possibile percorrere la <strong>Via Francesca della Sambuca</strong> in direzione Bologna, raggiungendo il <strong>Passo della Collina</strong> e <strong>Spedaletto</strong>.</p>
+                </div>
+                <p class="note-clima" data-i18n="clima">❄️ La struttura non dispone di aria condizionata, ma grazie alla posizione collinare gode di un clima particolarmente fresco durante il periodo estivo.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="servizi" class="bg-alt">
+    <div class="container">
+        <h2 data-i18n="serv_title">Servizi offerti</h2>
+        <p class="section-subtitle" data-i18n="serv_sub">Tutto il necessario per un soggiorno comodo e piacevole</p>
+        <div class="servizi-grid">
+            <div class="servizio-card"><span class="icon">🛏️</span><h4 data-i18n="s1">Biancheria da letto</h4></div>
+            <div class="servizio-card"><span class="icon">🧖</span><h4 data-i18n="s2">Asciugamani</h4></div>
+            <div class="servizio-card"><span class="icon">🍳</span><h4 data-i18n="s3">Uso cucina</h4></div>
+            <div class="servizio-card"><span class="icon">🧺</span><h4 data-i18n="s4">Lavatrice</h4></div>
+            <div class="servizio-card"><span class="icon">🛁</span><h4 data-i18n="s5">Vasca idromassaggio esterna</h4></div>
+            <div class="servizio-card"><span class="icon">🔌</span><h4 data-i18n="s6">Ricarica biciclette elettriche</h4></div>
+            <div class="servizio-card"><span class="icon">🏍️</span><h4 data-i18n="s7">Parcheggio / ricovero moto coperto</h4></div>
+            <div class="servizio-card"><span class="icon">🔥</span><h4 data-i18n="s8">Barbecue</h4></div>
+            <div class="servizio-card"><span class="icon">🥬</span><h4 data-i18n="s9">Orto con verdure di stagione</h4></div>
+            <div class="servizio-card"><span class="icon">📚</span><h4 data-i18n="s10">Biblioteca degli ospiti</h4></div>
+        </div>
+    </div>
+</section>
+
+<section id="galleria">
+    <div class="container">
+        <h2 data-i18n="gall_title">Galleria fotografica</h2>
+        <p class="section-subtitle" data-i18n="gall_sub">Uno sguardo a Il Corbezzolo</p>
+        <div class="slideshow">
+            <div class="slide active">
+                <img src="images/casa_inverno.jpg" alt="La casa in inverno">
+                <div class="slide-caption">La casa in inverno — Il Corbezzolo sotto la neve</div>
+            </div>
+            <div class="slide">
+                <img src="images/casa2.jpg" alt="Vista esterna">
+                <div class="slide-caption">Vista esterna — Facciata con il vigneto</div>
+            </div>
+            <div class="slide">
+                <img src="images/matrimoniale.jpg" alt="Camera matrimoniale">
+                <div class="slide-caption">Camera matrimoniale — Camera con letto matrimoniale in ottone</div>
+            </div>
+            <div class="slide">
+                <img src="images/letti_singoli.jpg" alt="Camera con letti singoli">
+                <div class="slide-caption">Camera con letti singoli — Camera con due letti singoli</div>
+            </div>
+            <div class="slide">
+                <img src="images/cucina.jpg" alt="Cucina">
+                <div class="slide-caption">Cucina — Cucina completamente equipaggiata</div>
+            </div>
+            <div class="slide">
+                <img src="images/pranzo.jpg" alt="Zona pranzo">
+                <div class="slide-caption">Zona pranzo — Zona pranzo con TV</div>
+            </div>
+            <div class="slide">
+                <img src="images/bagno.jpg" alt="Bagno">
+                <div class="slide-caption">Bagno — Bagno moderno</div>
+            </div>
+            <div class="slide">
+                <img src="images/idromassaggio.jpg" alt="Piscina idromassaggio">
+                <div class="slide-caption">Piscina idromassaggio — Piscina idromassaggio esterna</div>
+            </div>
+            <div class="slide">
+                <img src="images/barbecue.jpg" alt="Barbecue">
+                <div class="slide-caption">Barbecue — Area barbecue nel resede ombreggiato</div>
+            </div>
+            <div class="slide">
+                <img src="images/giardino.jpg" alt="Giardino">
+                <div class="slide-caption">Giardino — Ampio giardino soleggiato</div>
+            </div>
+            <div class="slide">
+                <img src="images/relax.jpg" alt="Area relax">
+                <div class="slide-caption">Area relax — Angolo relax nel portico</div>
+            </div>
+            <div class="slide">
+                <img src="images/relax2.jpg" alt="Area relax esterna">
+                <div class="slide-caption">Area relax esterna — Vista dell'area esterna</div>
+            </div>
+            <div class="slide">
+                <img src="images/panorama.jpg" alt="Panorama con arcobaleno">
+                <div class="slide-caption">Panorama con arcobaleno — Vista panoramica sulle colline pistoiesi</div>
+            </div>
+            <div class="slide">
+                <img src="images/paesaggio_inverno.jpg" alt="Paesaggio invernale">
+                <div class="slide-caption">Paesaggio invernale — Vista invernale con neve</div>
+            </div>
+            <div class="slide">
+                <img src="images/paesaggio_inverno2.jpg" alt="Paesaggio invernale 2">
+                <div class="slide-caption">Paesaggio invernale 2 — La casa nel paesaggio invernale</div>
+            </div>
+            <div class="slide">
+                <img src="images/paesaggio_lai.jpg" alt="Paesaggio primaverile">
+                <div class="slide-caption">Paesaggio primaverile — Sentieri nei dintorni</div>
+            </div>
+            <div class="slide">
+                <img src="images/fiore.jpg" alt="Fiori invernali">
+                <div class="slide-caption">Fiori invernali — Fiori nel giardino in inverno</div>
+            </div>
+            <div class="slide">
+                <img src="images/fiore2.jpg" alt="Fiori primaverili">
+                <div class="slide-caption">Fiori primaverili — Fiori di primavera</div>
+            </div>
+            <div class="slide">
+                <img src="images/fiori.jpg" alt="Fiori del giardino">
+                <div class="slide-caption">Fiori del giardino — Narcisi e giacinti nel giardino</div>
+            </div>
+            <div class="slide">
+                <img src="images/verdure2.jpg" alt="Orto - pomodori">
+                <div class="slide-caption">Orto - pomodori — Pomodori freschi dall'orto</div>
+            </div>
+            <div class="slide">
+                <img src="images/libri.jpg" alt="Biblioteca degli ospiti">
+                <div class="slide-caption">Biblioteca degli ospiti — Scambia un libro con gli altri ospiti</div>
+            </div>
+            <button class="slide-arrow prev" aria-label="Precedente">‹</button>
+            <button class="slide-arrow next" aria-label="Successivo">›</button>
+        </div>
+        <div class="slide-dots">
+            <button class="dot active" aria-label="Foto 1"></button>
+            <button class="dot" aria-label="Foto 2"></button>
+            <button class="dot" aria-label="Foto 3"></button>
+            <button class="dot" aria-label="Foto 4"></button>
+            <button class="dot" aria-label="Foto 5"></button>
+            <button class="dot" aria-label="Foto 6"></button>
+            <button class="dot" aria-label="Foto 7"></button>
+            <button class="dot" aria-label="Foto 8"></button>
+            <button class="dot" aria-label="Foto 9"></button>
+            <button class="dot" aria-label="Foto 10"></button>
+            <button class="dot" aria-label="Foto 11"></button>
+            <button class="dot" aria-label="Foto 12"></button>
+            <button class="dot" aria-label="Foto 13"></button>
+            <button class="dot" aria-label="Foto 14"></button>
+            <button class="dot" aria-label="Foto 15"></button>
+            <button class="dot" aria-label="Foto 16"></button>
+            <button class="dot" aria-label="Foto 17"></button>
+            <button class="dot" aria-label="Foto 18"></button>
+            <button class="dot" aria-label="Foto 19"></button>
+            <button class="dot" aria-label="Foto 20"></button>
+            <button class="dot" aria-label="Foto 21"></button>
+        </div>
+        <div class="gallery-grid">
+            <figure><img src="images/casa_inverno.jpg" alt="La casa in inverno"><figcaption>La casa in inverno</figcaption></figure>
+            <figure><img src="images/casa2.jpg" alt="Vista esterna"><figcaption>Vista esterna</figcaption></figure>
+            <figure><img src="images/matrimoniale.jpg" alt="Camera matrimoniale"><figcaption>Camera matrimoniale</figcaption></figure>
+            <figure><img src="images/letti_singoli.jpg" alt="Camera con letti singoli"><figcaption>Camera con letti singoli</figcaption></figure>
+            <figure><img src="images/cucina.jpg" alt="Cucina"><figcaption>Cucina</figcaption></figure>
+            <figure><img src="images/pranzo.jpg" alt="Zona pranzo"><figcaption>Zona pranzo</figcaption></figure>
+            <figure><img src="images/bagno.jpg" alt="Bagno"><figcaption>Bagno</figcaption></figure>
+            <figure><img src="images/idromassaggio.jpg" alt="Piscina idromassaggio"><figcaption>Piscina idromassaggio</figcaption></figure>
+            <figure><img src="images/barbecue.jpg" alt="Barbecue"><figcaption>Barbecue</figcaption></figure>
+            <figure><img src="images/giardino.jpg" alt="Giardino"><figcaption>Giardino</figcaption></figure>
+            <figure><img src="images/relax.jpg" alt="Area relax"><figcaption>Area relax</figcaption></figure>
+            <figure><img src="images/relax2.jpg" alt="Area relax esterna"><figcaption>Area relax esterna</figcaption></figure>
+            <figure><img src="images/panorama.jpg" alt="Panorama con arcobaleno"><figcaption>Panorama con arcobaleno</figcaption></figure>
+            <figure><img src="images/paesaggio_inverno.jpg" alt="Paesaggio invernale"><figcaption>Paesaggio invernale</figcaption></figure>
+            <figure><img src="images/paesaggio_inverno2.jpg" alt="Paesaggio invernale 2"><figcaption>Paesaggio invernale 2</figcaption></figure>
+            <figure><img src="images/paesaggio_lai.jpg" alt="Paesaggio primaverile"><figcaption>Paesaggio primaverile</figcaption></figure>
+            <figure><img src="images/fiore.jpg" alt="Fiori invernali"><figcaption>Fiori invernali</figcaption></figure>
+            <figure><img src="images/fiore2.jpg" alt="Fiori primaverili"><figcaption>Fiori primaverili</figcaption></figure>
+            <figure><img src="images/fiori.jpg" alt="Fiori del giardino"><figcaption>Fiori del giardino</figcaption></figure>
+            <figure><img src="images/verdure2.jpg" alt="Orto - pomodori"><figcaption>Orto - pomodori</figcaption></figure>
+            <figure><img src="images/libri.jpg" alt="Biblioteca degli ospiti"><figcaption>Biblioteca degli ospiti</figcaption></figure>
+        </div>
+    </div>
+</section>
+
+<section id="territorio" class="bg-alt">
+    <div class="container">
+        <h2 data-i18n="terr_title">Informazioni sul territorio</h2>
+        <p class="section-subtitle" data-i18n="terr_sub">Scopri cosa puoi visitare nei dintorni</p>
+        <div class="territorio-grid">
+            <div class="territorio-card"><h3><a href="https://www.viafrancescadellasambuca.it/" target="_blank" rel="noopener" data-i18n="terr1_title">Via Francesca della Sambuca</a></h3><p data-i18n="terr1_desc">Itinerari ed escursioni giornaliere nelle vicinanze.</p></div>
+            <div class="territorio-card"><h3><a href="https://www.visitpistoia.eu/" target="_blank" rel="noopener" data-i18n="terr2_title">Visit Pistoia</a></h3><p data-i18n="terr2_desc">Eventi, attrazioni e visite culturali a Pistoia.</p></div>
+            <div class="territorio-card"><h3><a href="https://www.trenitalia.com/" target="_blank" rel="noopener" data-i18n="terr3_title">Trenitalia</a></h3><p data-i18n="terr3_desc">Collegamenti ferroviari tra la stazione di Corbezzi, Pistoia e le principali città d'arte della Toscana.</p></div>
+            <div class="territorio-card"><h3><a href="https://www.feelflorence.it/it" target="_blank" rel="noopener" data-i18n="terr4_title">Firenze</a></h3><p data-i18n="terr4_desc">Scopri events, musei e attrazioni della città di Firenze.</p></div>
+        </div>
+        <h2 style="margin-top:50px;" data-i18n="terr_map">Dove si trova</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps?q=Via+Stazione+di+Corbezzi+7A,+Pistoia&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mappa Il Corbezzolo"></iframe>
+        </div>
+    </div>
+</section>
+
+<section id="contatti">
+    <div class="container">
+        <h2 data-i18n="cont_title">Contatti</h2>
+        <p class="section-subtitle" data-i18n="cont_sub">Scrivici per informazioni o per prenotare il tuo soggiorno</p>
+        <div class="contact-grid">
+            <div class="contact-info-card">
+                <h3>Il Corbezzolo</h3>
+                <p>📍 Via Stazione di Corbezzi 7A, Pistoia</p>
+                <p>👤 Host: Ilaria e Massimo</p>
+                <p>📞 <a href="tel:+393297973369">329 797 3369</a></p>
+                <p>✉️ <a href="mailto:ilcorbezzolo7@gmail.com">ilcorbezzolo7@gmail.com</a></p>
+                <p>💬 <a href="https://wa.me/393297973369" target="_blank" rel="noopener" data-i18n="wa_link">Scrivici su WhatsApp</a></p>
+                <hr style="margin:20px 0;border-color:rgba(255,255,255,0.2);">
+                <p data-i18n="cont_urgenti">Risponderemo al tuo messaggio il prima possibile. Per richieste urgenti, ti consigliamo di contattarci telefonicamente o via WhatsApp.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+            <h3>Il Corbezzolo</h3>
+            <p>Casetta in collina vicino Pistoia, Toscana.<br>Vista panoramica, natura e relax.</p>
+        </div>
+        <div class="footer-col">
+            <h3>Contatti</h3>
+            <p>Host: Ilaria e Massimo<br>
+            Tel: <a href="tel:+393297973369">329 797 3369</a><br>
+            Email: <a href="mailto:ilcorbezzolo7@gmail.com">ilcorbezzolo7@gmail.com</a><br>
+            Via Stazione di Corbezzi 7A, Pistoia</p>
+        </div>
+        <div class="footer-col">
+            <h3>Link utili</h3>
+            <p>
+                <a href="https://www.viafrancescadellasambuca.it/" target="_blank" rel="noopener">Via Francesca della Sambuca</a><br>
+                <a href="https://www.visitpistoia.eu/" target="_blank" rel="noopener">Visit Pistoia</a><br>
+                <a href="https://www.trenitalia.com/" target="_blank" rel="noopener">Trenitalia</a>
+            </p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        &copy; 2026 Il Corbezzolo - Casa Vacanze. Tutti i diritti riservati.
+    </div>
+</footer>
+
+<a href="https://wa.me/393297973369" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contattaci su WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="28" height="28" fill="#fff">
+        <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.348.659 4.543 1.804 6.41L4 29l7.81-1.762A11.94 11.94 0 0 0 16.001 27C22.629 27 28 21.627 28 15S22.629 3 16.001 3zm0 21.818c-1.94 0-3.79-.523-5.39-1.51l-.386-.236-4.62 1.043 1.07-4.5-.252-.398A9.78 9.78 0 0 1 6.18 15c0-5.42 4.4-9.818 9.82-9.818S25.82 9.58 25.82 15 21.42 24.818 16.001 24.818zm5.41-7.34c-.296-.148-1.75-.864-2.02-.963-.27-.099-.467-.148-.664.148-.197.296-.762.963-.934 1.16-.172.197-.345.222-.64.074-.296-.148-1.25-.46-2.382-1.47-.88-.785-1.474-1.755-1.646-2.05-.172-.296-.018-.456.13-.604.148-.148.345-.382.518-.578.172-.197.23-.336.345-.56.115-.222.057-.41-.04-.56-.099-.148-.886-2.13-1.214-2.92-.32-.77-.646-.664-.886-.677-.222-.012-.477-.014-.733-.014-.256 0-.672.099-.92.346-.247.247-1.087 1.063-1.087 2.595 0 1.532 1.112 3.013 1.267 3.224.155.21 2.13 3.245 5.16 4.42 3.03 1.176 3.03.785 4.122.713 1.087-.074 1.75-.86 1.997-1.68.247-.82.247-1.52.173-1.68-.074-.155-.272-.247-.568-.395z"/>
+    </svg>
+</a>
+
+<div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose">&#x2715;</button>
+    <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+    <div class="lightbox-inner">
+        <img src="" alt="" id="lightboxImg">
+    </div>
+    <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
